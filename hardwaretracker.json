@@ -1,0 +1,24 @@
+{
+  "warehouse" : [ {
+    "serialNumber" : "INT-100",
+    "model" : "Intel Core i5",
+    "category" : "CPU",
+    "addedDate" : "2026-12-08"
+  }, {
+    "serialNumber" : "SN-0042",
+    "model" : "Kingston Fury 16GB DDR4",
+    "category" : "RAM",
+    "addedDate" : "2026-12-08"
+  }, {
+    "serialNumber" : "sdvvge",
+    "model" : "феркфу",
+    "category" : "RAM",
+    "addedDate" : "2026-12-09"
+  } ],
+  "inUse" : [ {
+    "serialNumber" : "SSD-7",
+    "model" : "Samsung 970 EVO",
+    "category" : "Storage (SSD/HDD)",
+    "addedDate" : "2026-12-08"
+  } ]
+}
